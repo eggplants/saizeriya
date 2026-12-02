@@ -8,7 +8,7 @@ import logging
 import shlex
 import sys
 import time
-from _colorize import can_colorize, get_theme  # ty: ignore[unresolved-import]
+from _colorize import can_colorize, get_theme
 from datetime import UTC, datetime
 from pathlib import Path
 from typing import TYPE_CHECKING, Any, NoReturn

@@ -16,7 +16,11 @@ mise run ci                 # pre-commit + pytest-cov (matches CI)
 mise run docs               # generate pdoc HTML under ./docs
 mise run build              # uv build (sdist + wheel)
 mise run update-shops       # regenerate saizeriya/shops.py via scripts/update_shops.py
+mise run renovate-validate  # check .github/renovate.json
+mise run renovate-dry-run   # report what Renovate would raise, changing nothing
 ```
+
+Renovate (`.github/renovate.json`) raises the action and image digests, the tools in `mise.toml` and `uv.lock` once a month. The tool versions in `mise.toml` are exact for its sake: it leaves a tool set to `latest` alone.
 
 Run a single test file or test:
 
